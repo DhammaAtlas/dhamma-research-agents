@@ -11,8 +11,9 @@ function allow(opts,keys){requireThat(Object.keys(opts).every(k=>keys.includes(k
 function readLocal(rel){requireThat(rel.startsWith('out/private/'),'PRIVATE_PATH_REQUIRED');const b=boundedRead(safePath(ROOT,rel));const value=JSON.parse(b);requireThat(canonicalBytes(value).equals(b),'NONCANONICAL_LOCAL_DRAFT');return value}
 async function main(){
  const {cmd,opts}=parse(process.argv.slice(2));
- if(cmd==='help'){console.log('demo [--write run_id] | gateway-overview --gateway PATH | approve --draft out/private/FILE --reviewer ID --confirm-sha HASH --write ID | export --draft out/private/FILE --approval out/private/FILE --write ID | eval');return}
+ if(cmd==='help'){console.log('demo [--write run_id] | gateway-overview --gateway PATH | approve --draft out/private/FILE --reviewer ID --confirm-sha HASH --write ID | export --draft out/private/FILE --approval out/private/FILE --write ID | source-pilot [--source-dir PATH] | eval');return}
  if(cmd==='gateway-overview'){allow(opts,['--gateway']);requireThat(opts['--gateway'],'GATEWAY_REQUIRED');const a=await readOnlyGateway(opts['--gateway']);process.stdout.write(a.bytes);return}
+ if(cmd==='source-pilot'){allow(opts,['--source-dir']);const {runSourcePilot}=await import('./source-pilot.mjs');const d=runSourcePilot(opts['--source-dir']??null);process.stdout.write(canonicalBytes(d));return}
  if(cmd==='eval'){allow(opts,[]);const {checkEvalPlan}=await import('./eval-plan.mjs');console.log(JSON.stringify(checkEvalPlan()));return}
  const artifact=loadOffline();
  if(cmd==='demo'){allow(opts,['--write']);const d=runDemo(artifact);if(opts['--write']){const id=opts['--write'];requireThat(/^[a-z0-9_-]{2,40}$/.test(id),'BAD_OUTPUT_ID');privateWrite(ROOT,`out/private/${id}.json`,canonicalBytes(d));privateWrite(ROOT,`out/private/${id}.md`,Buffer.from(renderDraft(d)))}console.log(renderDraft(d));console.log('Draft confirmation digest: '+hashJSON(d));return}

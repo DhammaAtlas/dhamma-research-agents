@@ -276,3 +276,13 @@ The owner authorized the new public code repository and initial local-first impl
 | ADR-26 gateway demo | Exact pinned existing gateway engine and projected public metadata-only fixture | Copy whole snapshot into new repo; live public query on every test | Small deterministic reproducible fixture, no private data or raw passages; full actual gateway integration is opt-in local read-only and exact-pin validated. |
 | ADR-27 reviewer authentication | Self-attested local owner review bound to draft digest and expiry; no publishing tool | Treat CLI confirmation as remote authentication | Honest security boundary. Future remote review requires stronger authenticated actor identity and separate publication authorization. |
 
+
+### Primary-source pilot decisions (31 December 2026)
+
+| Decision | Selected vs alternatives | Trade-off |
+|---|---|---|
+| ADR-28 | Allowlisted exact local public source bytes vs arbitrary live downloader | Offline replay, no dynamic URL/redirect or permission drift; caller obtains lawful source separately. |
+| ADR-29 | Exact root-segment UTF-8 hash vs whole-image SHA + inspected scan locator | Text identity and image identity kept distinct; no invented scan OCR. |
+| ADR-30 | Source family fixed by source edition/physical object vs count each segment/page as independent witness | Avoid false independence; multiple edition leaves remain one epigraphic family. |
+| ADR-31 | Questions review-eligible after exact replay; geographic/cross-layer claims held vs automatic verification | Source receipt is not truth or independent corroboration; qualified reviewers needed. |
+| ADR-32 | Separate source-pilot command, no new approval/export route vs use existing metadata approval | Scope-specific safe output; no unreviewed research publication. |

@@ -1,3 +1,5 @@
 # MVP scope
 
 Implemented deterministic public metadata demo, artifact and receipt hashes, exact JSON pointer verification, typed claims/held contradiction edge, strict JSON schemas, bounded read-only local gateway overview, local approval and export gates, tests, fixture manifest, and CI. No paid model, private adapter, live network in demo, remote publication, or mutation of existing datasets. The 30 gold questions are a design for independent evaluation; no measured scholarly accuracy yet. The 32 negative contract cases and smoke tests validate only the executable scope. Full source retrieval/canonical text/translation alignment, independent opposition retrieval, and authenticated review are future work.
+
+Next pilot adds separate `source-pilot` command: five actual public source files replayed locally, two source families, four narrow scope questions eligible for independent human review and two broader non-entailment holds; zero verified scholarly claims. Offline no source replay. 45/45 actual local tests; 30 gold unscored. Existing approval and metadata gateway unchanged.
