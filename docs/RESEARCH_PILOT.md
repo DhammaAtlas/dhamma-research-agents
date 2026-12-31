@@ -30,3 +30,25 @@ Deterministic draft hash: `59736578530786791db0cace78318c7e04a8fadce8d4f82f14f9e
 ## Next research phase
 
 Implement bounded canonical receipt lookup and edition alignment, explicit opposition search, source-family grouping derived from native provenance rather than candidate assertions, and independent blinded evaluation. Before adding private sources or any external model, obtain explicit source-policy and cost approval; no public export tool exists. Do not interpret 37 unit/contract test successes as doctrinal or historical research accuracy.
+
+## Next pilot candidate — Jambudīpa source-scope (31 December 2026)
+
+Question for independent review: how do AN3.80 and AN9.21 use Jambudīpa, and can these establish exact modern geography? How should the independently dated Rummindei inscription be handled? This is a quote-free evidence review fixture, not an adjudicated historical study.
+
+Primary source: MS Pāli root edition, Mahāsaṅgīti Tipiṭaka Buddhavasse 2500, Dhamma Society 2005, Bilara adaptation. [Publication register at pin](https://github.com/suttacentral/bilara-data/blob/407bcb3a058a255100a084a35a5e32ef80fae43e/_publication.json), record scpub64 Public Domain Mark; register 328420 B SHA-256 0cb996338b4a2669e76f8c677a978b2817460c856f77bef63e589aa8fd3a9aab. Other publication entries include a respectful request against AI-derived uses; no translation text is used in the pilot, supplied to a model, stored or trained upon. Only the source-specific ancient root entry is used for deterministic local hash replay.
+
+| Source | Edition/locator | Exact bytes / SHA-256 |
+|---|---|---|
+| [AN3.80](https://github.com/suttacentral/bilara-data/blob/407bcb3a058a255100a084a35a5e32ef80fae43e/root/pli/ms/sutta/an/an3/an3.80_root-pli-ms.json) | MS root :4.2 world-system enumeration; :9.8 conditional royal rule | 5059 / 5ae572068b8ec739057790be23274596cc2d5de98276805522a782943fb9edaf |
+| [AN9.21](https://github.com/suttacentral/bilara-data/blob/407bcb3a058a255100a084a35a5e32ef80fae43e/root/pli/ms/sutta/an/an9/an9.21_root-pli-ms.json) | MS root :1.1/:2.1/:3.1 groups compared | 1318 / 26ca816e70c4d19af45b89509374716cd586d166d250d5f23c539aee112fdf63 |
+| [Rummindei p164](https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n338.jpg) | Hultzsch 1925 CII I, section III lines 1–5, translation A–B | 3041116 / cc19dc50ed50f250f63b9d2a46f7df6a892de73bccdc3ebd39c4fbb65e8facbe |
+| [Rummindei plate](https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n339.jpg) | upper impression facing p164 (NOT lower Nigali Sagar image) | 1219456 / 7d53e8df57aa1b4750b6249ca97eb57143784520a8cc2b3451c2bc1ce9a35bf9 |
+| [Rummindei p165](https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n340.jpg) | translation C, top continuation only | 2728471 / c6e9d765d2be499f88f8a45decc0b9fe7b1115b63b59684fadf858c0a86c3303 |
+
+[IA item metadata](https://archive.org/metadata/InscriptionsOfAsoka.NewEditionByE.Hultzsch) declares Public Domain Mark. Three page images visually inspected, including the five-line upper impression. This is one inscription witness/source family, not three separate sources. Its 20th regnal year dates the epigraphic witness approximately to the 3rd century BCE, not the date of Buddha's birth; Hultzsch edition 1925 is a later source edition. Inscription edition and page identities do not constitute a new decipherment, contemporary eyewitness proof, or geographical conclusion. Exact five selected root Pāli segments are hashed as unmodified UTF-8 strings; scan hash binds whole exact image and bibliographic locator, not an OCR/line transcription. No source images or text in repo/public report.
+
+Review framing: AN3.80 cosmological enumeration and conditional contextual singular may coexist without contradiction. AN9.21 comparison does not supply modern coordinates. A later dated epigraphic attribution is a distinct source genre and does not resolve cosmological semantics. Two stronger inference questions remain held non-entailment; four narrow source-scope questions may be eligible for independent readers only after exact byte replay. No asserted historical or doctrinal conclusion verified.
+
+Actual local run: 45/45 passed (37 original + 8 new) with real pinned gateway and all five private local public source bytes; 0 skip/fail. Offline metadata-only mode 5 recorded hashes, 0 replay, all six held. Actual replay 5 exact files, 2 source families, 4 scope questions eligible for independent review, 2 held, 0 verified scholarly claims. 30 existing gold questions remain 0 scored. Hosted CI not asserted at local checkpoint. See immutable pin for segment hashes, rights, source URLs and scope; source input outside repo. No external model, no publishing or canonical data mutation.
+
+Next: independent qualified readers review, opposing-source evidence with exact permissions and witnesses, blind gold adjudication. No automatic promotion.

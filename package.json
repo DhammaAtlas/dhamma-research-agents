@@ -10,6 +10,7 @@
     "test": "node --test",
     "demo": "node src/cli.mjs demo",
     "eval": "node src/cli.mjs eval",
-    "gateway-overview": "node src/cli.mjs gateway-overview"
+    "gateway-overview": "node src/cli.mjs gateway-overview",
+    "source-pilot": "node src/cli.mjs source-pilot"
   }
 }

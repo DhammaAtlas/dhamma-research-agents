@@ -28,6 +28,15 @@ DHAMMA_GATEWAY_CHECKOUT=/path/to/clean/dhamma-research-mcp npm test
 ```
 The adapter checks exact Git commit, clean tree, manifest/snapshot/engine SHA-256 and tool read-only annotation, then invokes the existing engine's `corpus_overview` only. It outputs a strict projected public metadata subset, no primary text or private identifiers. Offline demo uses the exact same projection captured from that pin, hash-pinned and byte-replayed. Unsupported tool calls and revision drift fail closed. More search, receipt lookup, scholarly interpretation, and human benchmark scoring are future work.
 
+## Primary-source review pilot
+
+```bash
+npm run source-pilot
+node src/cli.mjs source-pilot --source-dir /path/to/private-reviewed-public-sources
+```
+
+First command reports recorded fingerprints only. Second replays exact allowlisted local files outside Git, no network or model. [Source pin](config/jambudipa-source-pin.json) specifies filenames, URLs, editions, hashes and rights. Obtain sources independently where permitted. Output contains quote-free metadata and review questions only; four eligible for independent human review on exact replay, two held, zero verified scholarly claims. See [research pilot](docs/RESEARCH_PILOT.md) and [implementation checkpoint](docs/IMPLEMENTATION.md). No publication or canonical graph modification.
+
 ## Boundaries
 - Metadata receipt verification is not semantic entailment; no canonical, historical, or doctrinal claim is *verified* by this MVP.
 - 30 gold tasks are predesigned, unscored pending independent review. The adversarial contract fixture suite is executable; see test output for actual results.

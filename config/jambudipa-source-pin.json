@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "pilot_id": "jambudipa_source_scope_v1",
+  "source_policy": "fixed_public_root_and_public_domain_edition_only",
+  "max_total_bytes": 8388608,
+  "source_licenses_note": "No translation texts are used. Root edition only (scpub64); no source training, model inference, quotations, or raw transfer. Page references link to public-domain scan. No verified scholarly interpretation.",
+  "sources": [
+    {
+      "id": "an380",
+      "filename": "an3.80.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/407bcb3a058a255100a084a35a5e32ef80fae43e/root/pli/ms/sutta/an/an3/an3.80_root-pli-ms.json",
+      "revision": "407bcb3a058a255100a084a35a5e32ef80fae43e",
+      "document": "Mahāsaṅgīti Tipiṭaka Buddhavasse 2500, Pāli root (MS), Bilara JSON adaptation",
+      "edition_date": "2005 (Dhamma Society); pinned digital revision 2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "source_family": "ms_pali_an",
+      "layer": "canonical_pali",
+      "rights": "public_domain_link_only",
+      "rights_url": "https://github.com/suttacentral/bilara-data/blob/407bcb3a058a255100a084a35a5e32ef80fae43e/_publication.json",
+      "publication_record": "scpub64 (MS ancient root edition, Public Domain Mark); do not consume translations or other publications",
+      "format": "json_segment",
+      "bytes": 5059,
+      "sha256": "5ae572068b8ec739057790be23274596cc2d5de98276805522a782943fb9edaf",
+      "locators": [
+        {
+          "id": "an3.80:4.2",
+          "bytes": 512,
+          "sha256": "8072098797d7d2c7aace77e9ef87376034b888cf10544aed76729ab82d9859c2"
+        },
+        {
+          "id": "an3.80:9.8",
+          "bytes": 184,
+          "sha256": "d1ce9cf73e136ed940f66ba16e53154a2e9c6d4b0325ea033f814741f9e1dd2b"
+        }
+      ]
+    },
+    {
+      "id": "an921",
+      "filename": "an9.21.json",
+      "url": "https://raw.githubusercontent.com/suttacentral/bilara-data/407bcb3a058a255100a084a35a5e32ef80fae43e/root/pli/ms/sutta/an/an9/an9.21_root-pli-ms.json",
+      "revision": "407bcb3a058a255100a084a35a5e32ef80fae43e",
+      "document": "Mahāsaṅgīti Tipiṭaka Buddhavasse 2500, Pāli root (MS), Bilara JSON adaptation",
+      "edition_date": "2005 (Dhamma Society); pinned digital revision 2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "source_family": "ms_pali_an",
+      "layer": "canonical_pali",
+      "rights": "public_domain_link_only",
+      "rights_url": "https://github.com/suttacentral/bilara-data/blob/407bcb3a058a255100a084a35a5e32ef80fae43e/_publication.json",
+      "publication_record": "scpub64 (MS ancient root edition, Public Domain Mark); do not consume translations or other publications",
+      "format": "json_segment",
+      "bytes": 1318,
+      "sha256": "26ca816e70c4d19af45b89509374716cd586d166d250d5f23c539aee112fdf63",
+      "locators": [
+        {
+          "id": "an9.21:1.1",
+          "bytes": 117,
+          "sha256": "09a823d59b191b2299285bd170623cb0deb4a28b1e1307c0ebab717c0364e350"
+        },
+        {
+          "id": "an9.21:2.1",
+          "bytes": 114,
+          "sha256": "d35ac2906916a848df2aaff2643c8fcdf8737a2847bedf97625a88a94f74c852"
+        },
+        {
+          "id": "an9.21:3.1",
+          "bytes": 114,
+          "sha256": "dd658c45e8315a6db6323bcc9476336f27eaa009940e003a45346841452e5769"
+        }
+      ]
+    },
+    {
+      "id": "hultzsch338",
+      "filename": "hultzsch-n338.jpg",
+      "url": "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n338.jpg",
+      "revision": "Internet Archive item InscriptionsOfAsoka.NewEditionByE.Hultzsch leaf n338",
+      "document": "E. Hultzsch, Inscriptions of Asoka, new edition, Corpus Inscriptionum Indicarum I, Clarendon Press for Government of India",
+      "edition_date": "1925",
+      "object_date": "20th regnal year of Aśoka (3rd century BCE; approximate, not a birth-date)",
+      "retrieved_at": "2026-12-31",
+      "source_family": "rummindei_pillar",
+      "layer": "epigraphic_edition",
+      "rights": "public_domain_mark_link_only",
+      "rights_url": "https://archive.org/metadata/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      "publication_record": "Internet Archive metadata licenseurl http://creativecommons.org/publicdomain/mark/1.0/; edition-linked scan, not new photography",
+      "format": "jpeg_page",
+      "bytes": 3041116,
+      "sha256": "cc19dc50ed50f250f63b9d2a46f7df6a892de73bccdc3ebd39c4fbb65e8facbe",
+      "locators": [
+        {
+          "id": "printed p.164, Rummindei section III, lines 1–5 and translation A–B",
+          "bytes": null,
+          "sha256": null
+        }
+      ]
+    },
+    {
+      "id": "hultzsch339",
+      "filename": "hultzsch-n339.jpg",
+      "url": "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n339.jpg",
+      "revision": "Internet Archive item InscriptionsOfAsoka.NewEditionByE.Hultzsch leaf n339",
+      "document": "E. Hultzsch, Inscriptions of Asoka, new edition, Corpus Inscriptionum Indicarum I, Clarendon Press for Government of India",
+      "edition_date": "1925",
+      "object_date": "20th regnal year of Aśoka (3rd century BCE; approximate, not a birth-date)",
+      "retrieved_at": "2026-12-31",
+      "source_family": "rummindei_pillar",
+      "layer": "epigraphic_edition",
+      "rights": "public_domain_mark_link_only",
+      "rights_url": "https://archive.org/metadata/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      "publication_record": "Internet Archive metadata licenseurl http://creativecommons.org/publicdomain/mark/1.0/; edition-linked scan, not new photography",
+      "format": "jpeg_page",
+      "bytes": 1219456,
+      "sha256": "7d53e8df57aa1b4750b6249ca97eb57143784520a8cc2b3451c2bc1ce9a35bf9",
+      "locators": [
+        {
+          "id": "plate facing p.164, upper five-line impression (not lower Nigali Sagar panel)",
+          "bytes": null,
+          "sha256": null
+        }
+      ]
+    },
+    {
+      "id": "hultzsch340",
+      "filename": "hultzsch-n340.jpg",
+      "url": "https://archive.org/download/InscriptionsOfAsoka.NewEditionByE.Hultzsch/page/n340.jpg",
+      "revision": "Internet Archive item InscriptionsOfAsoka.NewEditionByE.Hultzsch leaf n340",
+      "document": "E. Hultzsch, Inscriptions of Asoka, new edition, Corpus Inscriptionum Indicarum I, Clarendon Press for Government of India",
+      "edition_date": "1925",
+      "object_date": "20th regnal year of Aśoka (3rd century BCE; approximate, not a birth-date)",
+      "retrieved_at": "2026-12-31",
+      "source_family": "rummindei_pillar",
+      "layer": "epigraphic_edition",
+      "rights": "public_domain_mark_link_only",
+      "rights_url": "https://archive.org/metadata/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      "publication_record": "Internet Archive metadata licenseurl http://creativecommons.org/publicdomain/mark/1.0/; edition-linked scan, not new photography",
+      "format": "jpeg_page",
+      "bytes": 2728471,
+      "sha256": "c6e9d765d2be499f88f8a45decc0b9fe7b1115b63b59684fadf858c0a86c3303",
+      "locators": [
+        {
+          "id": "printed p.165, top translation C only",
+          "bytes": null,
+          "sha256": null
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cosmology",
+      "kind": "textual_scope_observation",
+      "layer": "canonical_pali",
+      "question": "Does AN3.80:4.2 enumerate multiple Jambudīpas within a world-system account?",
+      "evidence": [
+        {
+          "source_id": "an380",
+          "locator": "an3.80:4.2"
+        }
+      ],
+      "review_scope": "Inspect world-system enumeration only, not modern geography."
+    },
+    {
+      "id": "contextual_singular",
+      "kind": "textual_scope_observation",
+      "layer": "canonical_pali",
+      "question": "Does AN3.80:9.8 speak of royal rule in this Jambudīpa in a conditional account?",
+      "evidence": [
+        {
+          "source_id": "an380",
+          "locator": "an3.80:9.8"
+        }
+      ],
+      "review_scope": "Hypothetical royal rule; not a geographic boundary or historical event."
+    },
+    {
+      "id": "comparison",
+      "kind": "textual_scope_observation",
+      "layer": "canonical_pali",
+      "question": "Does AN9.21 compare Jambudīpa humans with Uttarakuru humans and Tāvatiṃsa devas?",
+      "evidence": [
+        {
+          "source_id": "an921",
+          "locator": "an9.21:1.1"
+        },
+        {
+          "source_id": "an921",
+          "locator": "an9.21:2.1"
+        },
+        {
+          "source_id": "an921",
+          "locator": "an9.21:3.1"
+        }
+      ],
+      "review_scope": "Comparison of groups in the passage, not modern map coordinates."
+    },
+    {
+      "id": "dated_inscription",
+      "kind": "inscription_edition_observation",
+      "layer": "epigraphic_edition",
+      "question": "Does Hultzsch’s Rummindei edition record a birthplace assertion associated with the 20th regnal year and identify the village name?",
+      "evidence": [
+        {
+          "source_id": "hultzsch338",
+          "locator": "printed p.164, Rummindei section III, lines 1–5 and translation A–B"
+        },
+        {
+          "source_id": "hultzsch339",
+          "locator": "plate facing p.164, upper five-line impression (not lower Nigali Sagar panel)"
+        },
+        {
+          "source_id": "hultzsch340",
+          "locator": "printed p.165, top translation C only"
+        }
+      ],
+      "review_scope": "A later inscription witness and 1925 editorial reading, not contemporaneous eyewitness evidence of the Buddha’s birth; no new decipherment or archaeology."
+    },
+    {
+      "id": "unique_modern_geography",
+      "kind": "historical_identity",
+      "layer": "historical",
+      "question": "Do these selected canonical passages determine one exact modern Jambudīpa geography?",
+      "evidence": [
+        {
+          "source_id": "an380",
+          "locator": "an3.80:4.2"
+        },
+        {
+          "source_id": "an380",
+          "locator": "an3.80:9.8"
+        },
+        {
+          "source_id": "an921",
+          "locator": "an9.21:3.1"
+        }
+      ],
+      "review_scope": "Insufficient: cosmological description and contextual singular use do not provide exact geographic boundaries."
+    },
+    {
+      "id": "inscription_resolves_cosmology",
+      "kind": "cross_layer_inference",
+      "layer": "editorial_inference",
+      "question": "Does the Rummindei inscription resolve the cosmological referent in AN3.80?",
+      "evidence": [
+        {
+          "source_id": "an380",
+          "locator": "an3.80:4.2"
+        },
+        {
+          "source_id": "hultzsch338",
+          "locator": "printed p.164, Rummindei section III, lines 1–5 and translation A–B"
+        }
+      ],
+      "review_scope": "Insufficient: distinct genre, dates and referents; neither item logically entails the other."
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "scope_not_geography",
+      "claim_ids": [
+        "cosmology",
+        "unique_modern_geography"
+      ],
+      "relation": "does_not_entail",
+      "status": "held",
+      "reason": "Enumerating world systems gives no modern boundary identification."
+    },
+    {
+      "id": "context_not_geography",
+      "claim_ids": [
+        "contextual_singular",
+        "unique_modern_geography"
+      ],
+      "relation": "does_not_entail",
+      "status": "held",
+      "reason": "Contextual singular and cosmological plurality can coexist; no contradiction established."
+    },
+    {
+      "id": "inscription_not_cosmology",
+      "claim_ids": [
+        "dated_inscription",
+        "inscription_resolves_cosmology"
+      ],
+      "relation": "does_not_entail",
+      "status": "held",
+      "reason": "A locally named epigraphic witness does not resolve cosmological meaning."
+    }
+  ]
+}
