@@ -20,11 +20,26 @@ jobs:
           ref: a104199dc4f2ab23a6723df26fb01882837da48e
           path: .ci-gateway
           persist-credentials: false
+      - name: Checkout exact public canonical receipt assets (read only)
+        uses: actions/checkout@v4
+        with:
+          repository: DhammaAtlas/tipitaka-release-assets
+          ref: 1a621f0bb12302541ac571e59e969e3f407e005e
+          path: .ci-canonical-assets
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /asset-manifest.json
+            /data/mcp_core_index.json
+            /data/mcp_collections/dhp.json
+            /data/mcp_collections/nc-7.json
+          persist-credentials: false
       - run: npm test
         env:
           DHAMMA_GATEWAY_CHECKOUT: ${{ github.workspace }}/.ci-gateway
+          DHAMMA_CANONICAL_ASSET_DIR: ${{ github.workspace }}/.ci-canonical-assets
       - run: npm run eval
       - run: npm run demo
       - run: npm run source-pilot
+      - run: npm run canonical-receipt -- --collection dhp --ref dhp1 --source-dir .ci-canonical-assets
       - name: Fail if a generated output is tracked
-        run: test -z "$(git status --porcelain)" && test -z "$(git ls-files out source-input)" && test -z "$(git ls-files -- '**/an3.80.json' '**/an9.21.json' '**/hultzsch-n*.jpg')"
+        run: test -z "$(git status --porcelain)" && test -z "$(git ls-files out source-input canonical-input .ci-canonical-assets)" && test -z "$(git ls-files -- '**/an3.80.json' '**/an9.21.json' '**/hultzsch-n*.jpg')"

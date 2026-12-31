@@ -8,3 +8,5 @@ __pycache__/
 coverage/
 .ci-gateway/
 source-input/
+.ci-canonical-assets/
+canonical-input/
