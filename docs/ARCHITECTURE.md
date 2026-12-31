@@ -1,6 +1,6 @@
 # Dhamma Research Agents — architecture, implementation plan and decision register
 
-**Private architecture baseline • 31 December 2026 • Standalone DhammaAtlas research project.** The audit of existing repositories was read-only. The owner subsequently authorized this isolated private project. Existing repositories, schedules, canonical datasets, Sites, visibility settings and deployments remain outside its write boundary. The architecture describes intended behavior; implementation status is recorded separately.
+**Public architecture baseline • 31 December 2026 • Standalone DhammaAtlas research project.** The audit was read-only. The owner authorized the isolated project and subsequently chose public visibility for its code and public-safe documentation. Existing repositories, schedules, canonical datasets, Sites and deployments remain outside its write boundary. Private source data and unpublished evidence remain local; implementation status is recorded separately.
 
 ## Executive recommendation
 
@@ -12,7 +12,7 @@ Start as a local Node.js CLI with deterministic JSON contracts, SQLite as an opt
 
 ## 1. Read-only repository inventory and reuse audit
 
-Method: the public [organization repository list](https://github.com/orgs/DhammaAtlas/repositories) showed nine public repositories; the connected GitHub inventory exposed six, including two private repositories. Direct authorized repository metadata and main-commit lookups verified **11 distinct repositories in the union**. This is not a claim about private repositories invisible to the authorized connection. No additional hidden repos were guessed. Public repository references below are commit-pinned; private references are shown solely for the owner, with no private raw content, quoted transcript, or copied source material. Access is confirmed for metadata and the specified probes, not for every file. `main` may advance after this snapshot.
+Method: the public [organization repository list](https://github.com/orgs/DhammaAtlas/repositories) showed nine public repositories; the authorized audit covered 11 distinct repositories including two private repositories. The nine public rows below are commit-pinned. Details of the two private repositories remain only in the owner's private audit; this is not a claim of exhaustive access to hidden repositories. No private source names, identifiers, contents or links are published here. The inspected revisions may advance.
 
 | Repository and inspected revision | Exact inspected evidence | Reuse / avoid |
 |---|---|---|
@@ -24,8 +24,8 @@ Method: the public [organization repository list](https://github.com/orgs/Dhamma
 | [buddhist-historical-atlas @ d5c96b3](https://github.com/DhammaAtlas/buddhist-historical-atlas/tree/d5c96b3cfc6fc2173ad5c42fab743a4334106d74), public | `schema/gazetteer.schema.json`, `data/manifest.json` v0.3.0, `package.json` | Reuse 30 places, 9 route stops, three evidence layers and coordinate precision. 15 canonical attestations; 15 not in early canon; 26 archaeological, 2 traditional and 2 debated labels in manifest (these are its data classifications, not independently re-reviewed here). Never promote modern coordinates merely from traditional name. |
 | [dhamma-atlas @ 921a085](https://github.com/DhammaAtlas/dhamma-atlas/tree/921a085fc9322813dd4443981f7187d8adc39826), public | `scripts/sync-stats.mjs`, `verify/misattributions.json`, README | Reuse portal link conventions, search metadata and curated quote/misattribution records. Future optional publication surface only. Do not build another public portal or use quote blacklist as canonical proof. |
 | [puredhamma-cosmos @ 58b5cb8](https://github.com/DhammaAtlas/puredhamma-cosmos/tree/58b5cb81d1aab886a31a6dd1e323906b7e448fc9), public | `scripts/build-cosmos.mjs`, `scripts/verify-cosmos.mjs`, `data/raw/scrape-manifest.json`, `package.json`, README | Reuse source URL/version/hash and safe reader/shard pattern. README reports 855 essays, 188 aligned concepts, 678 cited suttas; these are that corpus's editorial links, not verification of doctrine. Do not assume the integrated archive permission extends to another product or redistribution; link-only default. |
-| [waharaka-deshana-cosmos @ 64b91c8](https://github.com/DhammaAtlas/waharaka-deshana-cosmos/tree/64b91c8823159fdda1fdb7b67bc130d396e00407), private | `scripts/verify_comparative_evidence.py`, `scripts/verify_archive_outputs.py`, `docs/COMPARATIVE_EVIDENCE_V5.md`, `docs/LOCAL_REVIEW_SHEET.md` | Owner-authorized private adapter only: three-layer comparative evidence, source/line hashes, exact title metadata vs recording-identity boundaries, quarantine and local human review. Never ingest private transcript text into a public snapshot, public model context, logs, or public research deliverable. |
-| [waharaka-sermon-analysis @ 6421f3c](https://github.com/DhammaAtlas/waharaka-sermon-analysis/tree/6421f3c6421e91a272abd20ecd85d720be1b82b7), private | README, latest commit changed `sadaham-deshana.com/path-translation-concealment-hypothesis-si.md` (file accessible; content not reproduced) | Existing prior research register, useful source-discovery lead and provenance patterns, not authoritative facts. No stable programmatic interface verified; keep out of MVP automated ingestion. |
+| Private research corpus (identity withheld) | Owner-only audit; no public locators | Reuse the design pattern of layered evidence, exact source receipts and quarantine without importing any private corpus or metadata. |
+| Private research notes (identity withheld) | Owner-only audit; no public locators | Reuse the methodological pattern of source discovery and provenance; excluded from automated public ingestion. |
 | [.github @ 91909f2](https://github.com/DhammaAtlas/.github/tree/91909f22de200237d42be43aedba41deaacc8ebf), public | `profile/README.md` | Reuse public research principles, canonical/commentarial/archaeological distinctions and URI conventions. Never list private repos in org profile or publish private source names. |
 
 ### Reuse/duplication and technical debt
@@ -160,7 +160,7 @@ Verifier produces machine-readable reasons: missing locator/hash, mismatch, ambi
 | 4: Pilot hardening | Run 10 representative research dossiers, independent human adjudication, compare error rates vs single-model baseline, measure latency/cost and coverage | Meets targets below before any publication or optional web surface | 2–3 days |
 | Later: Optional web | Static reader for approved public exports, optional authenticated metadata gateway; no new canonical graph or secret-bearing browser client | Budget/rights/audience/release gate; explicit owner approval | estimate after pilot |
 
-MVP = phases 0–3, initially public read-only CLI. Phase 4 validates usefulness and quality. A local-only private adapter may be deferred entirely if rights or credentials are unresolved. The owner authorized an isolated private repository; no autonomous schedule or deployment is assumed. Use local fixture test runners and controlled live smoke only after authorization.
+MVP = phases 0–3, initially public read-only CLI. Phase 4 validates usefulness and quality. A local-only private adapter may be deferred entirely if rights or credentials are unresolved. The owner authorized an isolated public code repository; no autonomous schedule or deployment is assumed. Use local fixture test runners and controlled live smoke only after authorization.
 
 Proposed file layout (new repo only):
 ```
@@ -262,7 +262,7 @@ Use neutral questions, not a presupposed conclusion: (1) Anicca vs Anitya and ex
 
 ## 10. Scope and authorization checklist
 
-The owner authorized the new private repository and initial local-first implementation. Before expanding its scope, confirm permitted sources and licenses, exact gateway pin, optional model choice, reviewer and target output, and cost ceiling. Existing Tipiṭaka/Jātaka/Waharaka/portal/ontology/MCP repos and existing schedules untouched. New implementation may consume their approved read-only interfaces, not write into them. This document is private planning material and must not be published without review.
+The owner authorized the new public code repository and initial local-first implementation. Before expanding scope, confirm permitted sources and licenses, exact gateway pin, optional model choice, reviewer, target output and cost ceiling. Existing domain repositories and schedules remain untouched. New implementation may consume approved read-only interfaces, not write into them. Private research and the full owner audit remain outside public artifacts; publication of any research conclusion requires separate human approval.
 
 **Source links:** pinned repository evidence appears in Section 1. Current hosting docs are linked in Section 7. Security design draws on [MCP security guidance](https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices), and least-privilege/structured provenance practices; no claim of formal security certification. Numerical targets and effort estimates are proposed, not measured results.
 
@@ -270,7 +270,7 @@ The owner authorized the new private repository and initial local-first implemen
 
 | Decision | Chosen | Alternatives | Rationale and trade-off |
 |---|---|---|---|
-| ADR-23 visibility/license | Private repository; do not add a license until owner separately decides | MIT/public immediately | Permission to create a private repo is not permission to publish or license it; reuse remains limited. |
+| ADR-23 visibility/license | Public code and public-safe docs, private evidence local; no license until owner separately decides | Private repository; MIT immediately | Owner explicitly chose public repository visibility; this does not authorize private corpus disclosure, research publication or licensing. |
 | ADR-24 hashes | Git SHA-1 commit/blob identity plus separate SHA-256 artifact/source/receipt digests | Treat Git hash as source hash | Git IDs locate versions; SHA-256 binds exact research artifact bytes independently. |
 | ADR-25 model credentials | No model key, API or paid backend in initial MVP | Hosted LLM integration by default | Deterministic local entry point and fixture tests run without secrets or spending; optional later model interface requires separate authorization. |
 | ADR-26 gateway demo | Exact pinned existing gateway engine and projected public metadata-only fixture | Copy whole snapshot into new repo; live public query on every test | Small deterministic reproducible fixture, no private data or raw passages; full actual gateway integration is opt-in local read-only and exact-pin validated. |
