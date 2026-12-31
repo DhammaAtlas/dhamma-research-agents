@@ -1,2 +1,34 @@
-# dhamma-research-agents
-Private evidence-first Dhamma research workbench with read-only graph adapters, provenance verification, contradiction tracking and human review.
+# Dhamma Research Agents
+
+Public-code, local-first DhammaAtlas research workbench. Private research remains local. This MVP is an **evidence harness**, not a chatbot, a new canonical graph, a public website, or a research-accuracy claim. It uses the existing read-only Dhamma Research MCP gateway at an exact revision. No model key, paid API, raw private content, or deployment required.
+
+- [Architecture, public-safe repository audit, implementation plan and decisions](docs/ARCHITECTURE.md)
+- [Status and scope](docs/MVP_STATUS.md)
+- [Research pilot and verification log](docs/RESEARCH_PILOT.md)
+- [Source policy](docs/SOURCE_POLICY.md)
+
+## Run (Node 22+, no dependencies)
+```bash
+npm test
+npm run eval
+npm run demo
+# Write private local draft (refuses existing filenames)
+node src/cli.mjs demo --write example
+# Explicit local approval: copy the exact digest printed by demo; identity is self-attested
+node src/cli.mjs approve --draft out/private/example.json --reviewer local_owner --confirm-sha EXACT_PRINTED_HASH --write example
+node src/cli.mjs export --draft out/private/example.json --approval out/private/example.approval.json --write example
+```
+The last command writes a private local review export in ignored `out/approved/`. It does **not** publish, transmit externally, or promote the held geographic claim. Approval expires within one hour and fails if draft bytes/structured verdict are changed. The CLI output is local-only; do not place these folders on public hosting. No GitHub/deployment write tools exist in the implementation.
+
+## Real public gateway integration (optional)
+Clone the existing public gateway into a separate local checkout at exact commit `a104199dc4f2ab23a6723df26fb01882837da48e` and keep its tree clean. The gateway is read only; this project never changes it.
+```bash
+node src/cli.mjs gateway-overview --gateway /path/to/clean/dhamma-research-mcp
+DHAMMA_GATEWAY_CHECKOUT=/path/to/clean/dhamma-research-mcp npm test
+```
+The adapter checks exact Git commit, clean tree, manifest/snapshot/engine SHA-256 and tool read-only annotation, then invokes the existing engine's `corpus_overview` only. It outputs a strict projected public metadata subset, no primary text or private identifiers. Offline demo uses the exact same projection captured from that pin, hash-pinned and byte-replayed. Unsupported tool calls and revision drift fail closed. More search, receipt lookup, scholarly interpretation, and human benchmark scoring are future work.
+
+## Boundaries
+- Metadata receipt verification is not semantic entailment; no canonical, historical, or doctrinal claim is *verified* by this MVP.
+- 30 gold tasks are predesigned, unscored pending independent review. The adversarial contract fixture suite is executable; see test output for actual results.
+- Existing DhammaAtlas repositories, corpora, schedules, Sites and publication flows are out of scope. This repository contains public code and permitted public metadata only; private research remains local. No license or research publication decision has been made.

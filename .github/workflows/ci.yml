@@ -1,0 +1,29 @@
+name: Research harness CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Checkout exact public research gateway (read only)
+        uses: actions/checkout@v4
+        with:
+          repository: DhammaAtlas/dhamma-research-mcp
+          ref: a104199dc4f2ab23a6723df26fb01882837da48e
+          path: .ci-gateway
+          persist-credentials: false
+      - run: npm test
+        env:
+          DHAMMA_GATEWAY_CHECKOUT: ${{ github.workspace }}/.ci-gateway
+      - run: npm run eval
+      - run: npm run demo
+      - name: Fail if a generated output is tracked
+        run: test -z "$(git status --porcelain)" && test -z "$(git ls-files out)"

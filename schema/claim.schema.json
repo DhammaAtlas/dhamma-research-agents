@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "proposition",
+    "assertion_kind",
+    "layer",
+    "expected_value",
+    "evidence",
+    "requested_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+    },
+    "proposition": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "assertion_kind": {
+      "enum": [
+        "metadata_equals",
+        "editorial_hypothesis",
+        "historical_identity",
+        "canonical_quote"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "public_metadata",
+        "editorial_inference",
+        "canonical_pali",
+        "historical"
+      ]
+    },
+    "expected_value": {
+      "type": [
+        "string",
+        "number",
+        "boolean",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "receipt_id",
+          "stance",
+          "independence_group"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "receipt_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          },
+          "stance": {
+            "enum": [
+              "supports",
+              "qualifies",
+              "contradicts"
+            ]
+          },
+          "independence_group": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          }
+        }
+      },
+      "maxItems": 12
+    },
+    "requested_status": {
+      "const": "candidate"
+    }
+  }
+}

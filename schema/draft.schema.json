@@ -1,0 +1,388 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run",
+    "origin",
+    "receipt_artifact_sha256",
+    "receipts",
+    "claims",
+    "contradictions",
+    "verdicts",
+    "publication",
+    "scope_note"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "run": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "run_id",
+        "question",
+        "source_policy",
+        "model",
+        "max_calls",
+        "max_bytes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "source_policy": {
+          "const": "public_metadata_only"
+        },
+        "model": {
+          "const": "none"
+        },
+        "max_calls": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "max_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65536
+        }
+      }
+    },
+    "origin": {
+      "type": "object",
+      "required": [
+        "repository",
+        "commit",
+        "manifest_sha256",
+        "snapshot_sha256",
+        "tool",
+        "query_sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {
+          "const": "DhammaAtlas/dhamma-research-mcp"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "manifest_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "tool": {
+          "const": "corpus_overview"
+        },
+        "query_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "receipt_artifact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "receipts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "id",
+          "kind",
+          "artifact_sha256",
+          "locator",
+          "value_sha256",
+          "origin",
+          "rights",
+          "external_model_allowed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          },
+          "kind": {
+            "const": "public_metadata"
+          },
+          "artifact_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "locator": {
+            "type": "string",
+            "pattern": "^/corpora/[a-z0-9_]+/[a-z0-9_]+$"
+          },
+          "value_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "origin": {
+            "type": "object",
+            "required": [
+              "repository",
+              "commit",
+              "manifest_sha256",
+              "snapshot_sha256",
+              "tool",
+              "query_sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "repository": {
+                "const": "DhammaAtlas/dhamma-research-mcp"
+              },
+              "commit": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{40}$"
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "snapshot_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "tool": {
+                "const": "corpus_overview"
+              },
+              "query_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          },
+          "rights": {
+            "const": "link_only"
+          },
+          "external_model_allowed": {
+            "const": false
+          }
+        }
+      },
+      "maxItems": 20
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "id",
+          "proposition",
+          "assertion_kind",
+          "layer",
+          "expected_value",
+          "evidence",
+          "requested_status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          },
+          "proposition": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400
+          },
+          "assertion_kind": {
+            "enum": [
+              "metadata_equals",
+              "editorial_hypothesis",
+              "historical_identity",
+              "canonical_quote"
+            ]
+          },
+          "layer": {
+            "enum": [
+              "public_metadata",
+              "editorial_inference",
+              "canonical_pali",
+              "historical"
+            ]
+          },
+          "expected_value": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "receipt_id",
+                "stance",
+                "independence_group"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "receipt_id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+                },
+                "stance": {
+                  "enum": [
+                    "supports",
+                    "qualifies",
+                    "contradicts"
+                  ]
+                },
+                "independence_group": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+                }
+              }
+            },
+            "maxItems": 12
+          },
+          "requested_status": {
+            "const": "candidate"
+          }
+        }
+      },
+      "maxItems": 20
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "id",
+          "claim_ids",
+          "receipt_ids",
+          "relation",
+          "status",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "schema_version": {
+            "const": 1
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "maxItems": 2
+          },
+          "receipt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "maxItems": 12
+          },
+          "relation": {
+            "enum": [
+              "scope_mismatch",
+              "contradiction",
+              "translation_divergence",
+              "does_not_entail"
+            ]
+          },
+          "status": {
+            "const": "held"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400
+          }
+        }
+      },
+      "maxItems": 20
+    },
+    "verdicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "status",
+          "reasons",
+          "receipt_ids"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+          },
+          "status": {
+            "enum": [
+              "supported_metadata_only",
+              "held"
+            ]
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "maxItems": 20
+          },
+          "receipt_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+            },
+            "maxItems": 12
+          }
+        }
+      },
+      "maxItems": 20
+    },
+    "publication": {
+      "const": "not_authorized"
+    },
+    "scope_note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}

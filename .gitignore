@@ -1,0 +1,9 @@
+out/
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+coverage/
+.ci-gateway/

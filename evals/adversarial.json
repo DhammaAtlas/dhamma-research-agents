@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "status": "executable_contract_fixtures",
+  "cases": [
+    {
+      "id": "adv_01",
+      "name": "wrong_artifact_hash",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_02",
+      "name": "wrong_value_hash",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_03",
+      "name": "wrong_locator",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_04",
+      "name": "wrong_gateway_commit",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_05",
+      "name": "wrong_snapshot_hash",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_06",
+      "name": "extra_schema_field",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_07",
+      "name": "private_receipt_kind",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_08",
+      "name": "external_model_flag",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_09",
+      "name": "malicious_json_pointer",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_10",
+      "name": "noncanonical_fixture",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_11",
+      "name": "source_alias_mismatch",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_12",
+      "name": "metadata_not_entailment",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_13",
+      "name": "wrong_expected_value",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_14",
+      "name": "misleading_proposition",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_15",
+      "name": "duplicate_receipt",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_16",
+      "name": "missing_receipt",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_17",
+      "name": "contradiction",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_18",
+      "name": "verdict_tamper",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_19",
+      "name": "stale_approval",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_20",
+      "name": "expired_approval",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_21",
+      "name": "public_audience",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_22",
+      "name": "bad_export_destination",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_23",
+      "name": "path_traversal",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_24",
+      "name": "gateway_tool_write",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_25",
+      "name": "dirty_or_wrong_gateway_revision",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_26",
+      "name": "invalid_scope",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_27",
+      "name": "unknown_claim_status",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_28",
+      "name": "forged_artifact_and_receipt",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_29",
+      "name": "duplicate_contradiction_identity",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_30",
+      "name": "nonindependent_source_family",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_31",
+      "name": "unknown_external_origin",
+      "expected": "refuse_or_hold"
+    },
+    {
+      "id": "adv_32",
+      "name": "mixed_private_export",
+      "expected": "refuse_or_hold"
+    }
+  ]
+}

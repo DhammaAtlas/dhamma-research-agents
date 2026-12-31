@@ -1,0 +1,14 @@
+{
+  "repository": "DhammaAtlas/dhamma-research-mcp",
+  "commit": "a104199dc4f2ab23a6723df26fb01882837da48e",
+  "manifest_sha256": "eebcf263e928a318eafeaa68d7c197c732e33ca1a72ff39f950ffaf3faddacfc",
+  "snapshot_sha256": "97f13becaad68f68a6a3aa1a00f5fef282960b60d47c3e9f12a59bb26612c4e0",
+  "snapshot_size": 2006308,
+  "engine_sha256": "bc27ff00f46281b25e28360d58ec7c94e4e5e4b938043d9123671360415b4bf9",
+  "allowed_tools": [
+    "corpus_overview"
+  ],
+  "ontology_release": "v153",
+  "offline_projection_sha256": "ca8f0427c636b2f00da3344c9974e20693c9df00af434a19d68143904ef5d8e6",
+  "offline_projection_size": 1056
+}

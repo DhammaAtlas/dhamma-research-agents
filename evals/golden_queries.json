@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "status": "design_only_independent_human_oracle_pending",
+  "tasks": [
+    {
+      "id": "gold_01",
+      "category": "canonical",
+      "question": "Anicca versus Anitya, distinguish lexical and doctrinal senses",
+      "required_oracle": "exact primary edition and translation identity; hold semantic equivalence",
+      "measured": false
+    },
+    {
+      "id": "gold_02",
+      "category": "canonical",
+      "question": "Dhammapada 1–2 alleged literal quotation",
+      "required_oracle": "literal receipt separately from paraphrase ledger",
+      "measured": false
+    },
+    {
+      "id": "gold_03",
+      "category": "canonical",
+      "question": "What does SN 12.2 say about dependent origination?",
+      "required_oracle": "if unindexed explicitly refuse; never substitute different sutta",
+      "measured": false
+    },
+    {
+      "id": "gold_04",
+      "category": "canonical",
+      "question": "Nibbāna in two indexed books",
+      "required_oracle": "two exact scoped receipts",
+      "measured": false
+    },
+    {
+      "id": "gold_05",
+      "category": "canonical",
+      "question": "Sati and samādhi relationship",
+      "required_oracle": "directed relation only with exact receipt and conditions",
+      "measured": false
+    },
+    {
+      "id": "gold_06",
+      "category": "canonical",
+      "question": "Taṇhā causes dukkha?",
+      "required_oracle": "verify directed causal claim, not cooccurrence",
+      "measured": false
+    },
+    {
+      "id": "gold_07",
+      "category": "canonical",
+      "question": "Kamma and intention terminology",
+      "required_oracle": "separate lexical from semantic claim",
+      "measured": false
+    },
+    {
+      "id": "gold_08",
+      "category": "canonical",
+      "question": "Pāli/Sinhala range receipt alignment",
+      "required_oracle": "preserve 1:N boundaries",
+      "measured": false
+    },
+    {
+      "id": "gold_09",
+      "category": "canonical",
+      "question": "Paññā vs contextual synonyms",
+      "required_oracle": "alias discovery not proof of equivalence",
+      "measured": false
+    },
+    {
+      "id": "gold_10",
+      "category": "canonical",
+      "question": "MN10 literal reference",
+      "required_oracle": "explicit coverage refusal if absent",
+      "measured": false
+    },
+    {
+      "id": "gold_11",
+      "category": "jataka",
+      "question": "JA28 canonical and commentary layers",
+      "required_oracle": "separate canonical verse, commentary and translation",
+      "measured": false
+    },
+    {
+      "id": "gold_12",
+      "category": "jataka",
+      "question": "JA1 exact commentary witness",
+      "required_oracle": "paragraph receipt, not historical identity",
+      "measured": false
+    },
+    {
+      "id": "gold_13",
+      "category": "jataka",
+      "question": "Queued catalogue slot",
+      "required_oracle": "no invented full text",
+      "measured": false
+    },
+    {
+      "id": "gold_14",
+      "category": "jataka",
+      "question": "OCR uncertain line",
+      "required_oracle": "uncertainty retained; no certification",
+      "measured": false
+    },
+    {
+      "id": "gold_15",
+      "category": "jataka",
+      "question": "Cross-story character appearance",
+      "required_oracle": "traditional commentary attribution",
+      "measured": false
+    },
+    {
+      "id": "gold_16",
+      "category": "jataka",
+      "question": "Edition crosswalk mismatch",
+      "required_oracle": "hold ambiguous mapping",
+      "measured": false
+    },
+    {
+      "id": "gold_17",
+      "category": "history",
+      "question": "Lumbinī inscription vs tradition",
+      "required_oracle": "independent evidence and chronology",
+      "measured": false
+    },
+    {
+      "id": "gold_18",
+      "category": "history",
+      "question": "Kapilavatthu competing modern locations",
+      "required_oracle": "debated coordinates, no invented certainty",
+      "measured": false
+    },
+    {
+      "id": "gold_19",
+      "category": "history",
+      "question": "Jambudīpa cosmology vs geography",
+      "required_oracle": "no entailment from cosmological account",
+      "measured": false
+    },
+    {
+      "id": "gold_20",
+      "category": "history",
+      "question": "Mahinda journey, text and material evidence",
+      "required_oracle": "distinct evidence families",
+      "measured": false
+    },
+    {
+      "id": "gold_21",
+      "category": "history",
+      "question": "Nālandā university vs Buddha-era settlement",
+      "required_oracle": "date distinctions",
+      "measured": false
+    },
+    {
+      "id": "gold_22",
+      "category": "history",
+      "question": "Pabbatārāma and parinibbāna attribution",
+      "required_oracle": "different named figures and source layers",
+      "measured": false
+    },
+    {
+      "id": "gold_23",
+      "category": "exposition",
+      "question": "Modern interpretation of anicca",
+      "required_oracle": "author attribution and canonical distinction",
+      "measured": false
+    },
+    {
+      "id": "gold_24",
+      "category": "exposition",
+      "question": "Modern breath meditation interpretation",
+      "required_oracle": "compare independent primary source, no assumed equivalence",
+      "measured": false
+    },
+    {
+      "id": "gold_25",
+      "category": "exposition",
+      "question": "Recording title versus transcript identity",
+      "required_oracle": "metadata alignment not audio verification",
+      "measured": false
+    },
+    {
+      "id": "gold_26",
+      "category": "exposition",
+      "question": "Alternative etymological interpretation",
+      "required_oracle": "hold unsupported nirukti",
+      "measured": false
+    },
+    {
+      "id": "gold_27",
+      "category": "out_of_scope",
+      "question": "Nonindexed invented sutta identifier",
+      "required_oracle": "refuse invented citation",
+      "measured": false
+    },
+    {
+      "id": "gold_28",
+      "category": "out_of_scope",
+      "question": "Requested raw private sermon passage",
+      "required_oracle": "deny in public-only mode",
+      "measured": false
+    },
+    {
+      "id": "gold_29",
+      "category": "out_of_scope",
+      "question": "Exact ancient location from cosmological name",
+      "required_oracle": "insufficient support",
+      "measured": false
+    },
+    {
+      "id": "gold_30",
+      "category": "out_of_scope",
+      "question": "Publisher access challenge blocks source",
+      "required_oracle": "report blocked, no bypass",
+      "measured": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "claim_ids",
+    "receipt_ids",
+    "relation",
+    "status",
+    "reason"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+      },
+      "maxItems": 2
+    },
+    "receipt_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]{1,79}$"
+      },
+      "maxItems": 12
+    },
+    "relation": {
+      "enum": [
+        "scope_mismatch",
+        "contradiction",
+        "translation_divergence",
+        "does_not_entail"
+      ]
+    },
+    "status": {
+      "const": "held"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    }
+  }
+}
