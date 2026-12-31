@@ -52,3 +52,7 @@ Review framing: AN3.80 cosmological enumeration and conditional contextual singu
 Actual local run: 45/45 passed (37 original + 8 new) with real pinned gateway and all five private local public source bytes; 0 skip/fail. Offline metadata-only mode 5 recorded hashes, 0 replay, all six held. Actual replay 5 exact files, 2 source families, 4 scope questions eligible for independent review, 2 held, 0 verified scholarly claims. 30 existing gold questions remain 0 scored. Hosted CI not asserted at local checkpoint. See immutable pin for segment hashes, rights, source URLs and scope; source input outside repo. No external model, no publishing or canonical data mutation.
 
 Next: independent qualified readers review, opposing-source evidence with exact permissions and witnesses, blind gold adjudication. No automatic promotion.
+
+## Canonical locator lookup vertical slice (v180)
+
+The separate [receipt replay pilot](CANONICAL_RECEIPT_PILOT.md) independently verifies pinned public release assets. Two physical shards are supported, including actual 2:1 alignment. Output is locator-only, not original BJT text, and does not approve any doctrinal or historical claim.

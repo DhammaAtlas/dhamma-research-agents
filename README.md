@@ -41,3 +41,13 @@ First command reports recorded fingerprints only. Second replays exact allowlist
 - Metadata receipt verification is not semantic entailment; no canonical, historical, or doctrinal claim is *verified* by this MVP.
 - 30 gold tasks are predesigned, unscored pending independent review. The adversarial contract fixture suite is executable; see test output for actual results.
 - Existing DhammaAtlas repositories, corpora, schedules, Sites and publication flows are out of scope. This repository contains public code and permitted public metadata only; private research remains local. No license or research publication decision has been made.
+
+### Pinned canonical receipt lookup (v180)
+The read-only pilot supports physical shards `dhp` and `nc-7`. Use a separate local directory containing the four exact files in the [canonical asset pin](config/canonical-receipt-pin.json) from the immutable public release commit. It does not download, search all shards, or fetch original passages:
+
+```sh
+npm run canonical-receipt -- --collection dhp --ref dhp1
+npm run canonical-receipt -- --collection nc-7 --ref 'nc8.5#s01' --source-dir /path/to/exact-public-assets
+```
+
+The first command returns a held status, not replayed evidence. The second replays the manifest/core and only the selected shard, emitting source-layer links and exact range metadata (not text). See [canonical receipt pilot](docs/CANONICAL_RECEIPT_PILOT.md) for provenance, coverage and limitations.

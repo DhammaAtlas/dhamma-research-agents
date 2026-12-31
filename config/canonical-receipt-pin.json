@@ -1,0 +1,15 @@
+{
+  "release": "v180",
+  "repository": "https://github.com/DhammaAtlas/tipitaka-release-assets",
+  "commit": "1a621f0bb12302541ac571e59e969e3f407e005e",
+  "build_id": "ef2263fc3982975f2a1f6573b86bffb1607fe8d5fa540b55296164fd831470ac",
+  "indexed_physical_shards": 116,
+  "schema_version": 2,
+  "mcp_partition_version": 1,
+  "assets": {
+    "manifest": {"path": "asset-manifest.json", "bytes": 53076, "sha256": "e56e021d68152e303f9f5f2f33bfa192f2422b5742a0df8e37275971fc813b12"},
+    "core": {"path": "data/mcp_core_index.json", "bytes": 114863, "sha256": "0703a140d23b5a94e9738b140cc7f29e34332ae08b4849bd22b4f5abf654dfd3"},
+    "dhp": {"path": "data/mcp_collections/dhp.json", "bytes": 94982, "sha256": "7490676be33ebbb55b4464ee1b51d1478946911ee06fae7c56e269d0469425ad", "canonical_book": "dhp", "source_file": "kn-dhp"},
+    "nc-7": {"path": "data/mcp_collections/nc-7.json", "bytes": 25796, "sha256": "47f87cf5e7654f1211ccf3754a4171f3cb09397d2b4cb62cbf54b90176ac13ae", "canonical_book": "nc", "source_file": "kn-nc-5"}
+  }
+}

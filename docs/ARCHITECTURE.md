@@ -286,3 +286,6 @@ The owner authorized the new public code repository and initial local-first impl
 | ADR-30 | Source family fixed by source edition/physical object vs count each segment/page as independent witness | Avoid false independence; multiple edition leaves remain one epigraphic family. |
 | ADR-31 | Questions review-eligible after exact replay; geographic/cross-layer claims held vs automatic verification | Source receipt is not truth or independent corroboration; qualified reviewers needed. |
 | ADR-32 | Separate source-pilot command, no new approval/export route vs use existing metadata approval | Scope-specific safe output; no unreviewed research publication. |
+
+### ADR-033 — immutable canonical receipt locator pilot
+Choose v180 manifest/core and two physical shards, verified exact bytes, native BJT row coordinates and explicitly separate source layers instead of floating live requests or all-shard scans. Real range evidence is retained without synthetic splits. Output remains quote-free, metadata-only, held for unsupported scope or absent replay. Verify against independent caller query and exact pins; no promotion mechanism. Tradeoff: small deterministic scope rather than broad recall; update pins through reviewed future changes.
